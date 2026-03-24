@@ -14,5 +14,7 @@ Me gusta el apartado visual al momento de programar, es decir, me gusta y me est
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 # Contacto
-### www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288/)
+
+
 ### mendezalvarojavier1@gmail.com
