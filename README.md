@@ -16,5 +16,4 @@ Me gusta el apartado visual al momento de programar, es decir, me gusta y me est
 # Contacto
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288/)
 
-
-### mendezalvarojavier1@gmail.com
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mendezalvarojavier1@gmail.com)
