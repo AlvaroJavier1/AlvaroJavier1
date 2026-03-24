@@ -10,6 +10,8 @@ Me gusta el apartado visual al momento de programar, es decir, me gusta y me est
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 
+# Entorno de trabajo
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 # Contacto
 ### www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288
