@@ -6,7 +6,10 @@ Cursando quinto año de carrera en **Universidad Tecnologica de El Salvador.**
 Me gusta el apartado visual al momento de programar, es decir, me gusta y me estoy preparando en ser **Desarrollador FrontEnd.**
 
 # Lenguajes que uso
-### HTML CSS JavaScript
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
 
 # Contacto
 ### www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288
