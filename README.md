@@ -10,3 +10,4 @@ Me gusta el apartado visual al momento de programar, es decir, me gusta y me est
 
 # Contacto
 ### www.linkedin.com/in/alvaro-javier-mendez-garcia-986856288
+### mendezalvarojavier1@gmail.com
