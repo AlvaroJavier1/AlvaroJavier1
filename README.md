@@ -23,9 +23,8 @@
 ### 🚀 Mi Proyecto Destacado
 
 🛡️ **Ampara Seguros:** Una plataforma web institucional para una empresa de seguros, desarrollada con **React, TypeScript y Tailwind CSS**.
-- **Integración Backend:** Consumo de **API REST** para gestionar el envío de datos del formulario de contacto en tiempo real.
+* **Integración Backend:** Consumo de **API REST** para gestionar el envío de datos del formulario de contacto en tiempo real.  
 👉 **Puedes verlo aquí:** [Repositorio](https://github.com/AlvaroJavier1/Proyecto-Ampara) | [Demo en vivo](https://alvarojavier1.github.io/Proyecto-Ampara/)
-
 ---
 
 ### 📫 ¡Conectemos!
