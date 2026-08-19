@@ -15,13 +15,15 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=api&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ---
 
 ### 🚀 Mi Proyecto Destacado
 
-🛡️ **Ampara Seguros:** Una plataforma web institucional para una empresa de seguros, desarrollada con **React, TypeScript y Tailwind CSS**.  
+🛡️ **Ampara Seguros:** Una plataforma web institucional para una empresa de seguros, desarrollada con **React, TypeScript y Tailwind CSS**.
+- **Integración Backend:** Consumo de **API REST** para gestionar el envío de datos del formulario de contacto en tiempo real.
 👉 **Puedes verlo aquí:** [Repositorio](https://github.com/AlvaroJavier1/Proyecto-Ampara) | [Demo en vivo](https://alvarojavier1.github.io/Proyecto-Ampara/)
 
 ---
